@@ -1,0 +1,13 @@
+AI IIT Exam Solver (G_singh_devs) — Quick Start
+================================================
+
+1. Double-click ExamSolver.exe (no Python installation needed!).
+2. In the "Solve Quiz (PDF / CSV)" tab:
+   - Click "Launch Browser" to open Chrome or Edge with automation enabled.
+   - Log into your college portal and open your weekly assignment/quiz.
+   - Click "Browse PDF / CSV..." and pick your WhatsApp solution PDF or CSV.
+   - Click "Preview Matches (Dry Run)" first if you want to verify, then "Fill Quiz Now".
+   - Review your filled answers and click Submit manually (never auto-submits!).
+3. Use the "CSV Generator" tab anytime to create/edit solutions CSVs
+   (supports Numerical incl. negatives, Single Correct A-I, Multi Correct A-I,
+    and "Capture From Browser" for shuffled-safe question/option matching).
